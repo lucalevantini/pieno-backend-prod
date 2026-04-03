@@ -1,0 +1,19 @@
+
+{
+  "name": "pieno-backend-final",
+  "version": "1.0.0",
+  "description": "Pieno - AI Fuel Finder Backend",
+  "main": "pieno_server_final.js",
+  "scripts": {
+    "start": "node pieno_server_final.js",
+    "dev": "nodemon pieno_server_final.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
